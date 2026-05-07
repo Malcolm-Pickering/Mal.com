@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Mal.com</title>
+    <link>https://mal.com/</link>
+    <description>Malcolm Pickering's personal web log and project archive.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 26 Apr 2026 12:00:00 -0400</lastBuildDate>
+    <item>
+      <title>Welcome to Mal.com</title>
+      <link>https://mal.com/#/post/welcome-to-mal-dot-com</link>
+      <guid>https://mal.com/#/post/welcome-to-mal-dot-com</guid>
+      <pubDate>Sat, 25 Apr 2026 12:00:00 -0400</pubDate>
+      <description>A first post for a site that wants to feel handmade, durable, and slightly transmitted through a beige modem.</description>
+    </item>
+    <item>
+      <title>TJ Maintenance Log 001</title>
+      <link>https://mal.com/#/post/tj-maintenance-log-001</link>
+      <guid>https://mal.com/#/post/tj-maintenance-log-001</guid>
+      <pubDate>Sat, 11 Apr 2026 12:00:00 -0400</pubDate>
+      <description>A placeholder field note for repair logs, parts lists, trail lessons, and the strange joy of an older vehicle that talks back.</description>
+    </item>
+    <item>
+      <title>Japanese Study, Week One</title>
+      <link>https://mal.com/#/post/japanese-study-week-one</link>
+      <guid>https://mal.com/#/post/japanese-study-week-one</guid>
+      <pubDate>Mon, 30 Mar 2026 12:00:00 -0400</pubDate>
+      <description>A starter post for vocabulary, grammar patterns, media notes, and the satisfying click of recognizing a sentence in the wild.</description>
+    </item>
+  </channel>
+</rss>
